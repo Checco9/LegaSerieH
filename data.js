@@ -34,7 +34,7 @@ const DATA = {
       vinte: 0,
       pareggi: 0,
       perse: 0,
-      mvp: 3,
+      mvp: 4,
       dr: 0
     },
     {
@@ -44,7 +44,7 @@ const DATA = {
       vinte: 0,
       pareggi: 0,
       perse: 0,
-      mvp: 3,
+      mvp: 4,
       dr: 0
     }
     // Per aggiungere una nuova squadra, copia uno di questi blocchi
@@ -56,16 +56,16 @@ const DATA = {
   // puoi anche lasciare l'array vuoto [].
   marcatori: [
     {
-      nome: "Berardi", squadra: "FCAC", gol: 13,
+      nome: "Berardi", squadra: "FCAC", gol: 14,
       trofei: [
         { nome: "Scudetto", numero: 1 },
         { nome: "Pallone D'Oro", numero: 1 }
       ]
     },
-    { nome: "Campanale", squadra: "FCAC", gol: 10, trofei: [
+    { nome: "Campanale", squadra: "FCAC", gol: 11, trofei: [
       { nome: "Scudetto", numero: 1 }
     ] },
-    { nome: "Zaza", squadra: "FCAC", gol: 7, trofei: [
+    { nome: "Zaza", squadra: "FCAC", gol: 9, trofei: [
       { nome: "Scudetto", numero: 1 },
       { nome: "MVP Centrocampisti", numero: 1 }
     ] },
@@ -81,8 +81,8 @@ const DATA = {
     ] },
     { nome: "Dell'Accio", squadra: "High Sea", gol: 12, trofei: [] },
     { nome: "Capogna", squadra: "High Sea", gol: 8, trofei: [] },
-    { nome: "Bacellieri", squadra: "High Sea", gol: 4, trofei: [] },
-    { nome: "Chiarulli", squadra: "High Sea", gol: 4, trofei: [
+    { nome: "Bacellieri", squadra: "High Sea", gol: 5, trofei: [] },
+    { nome: "Chiarulli", squadra: "High Sea", gol: 7, trofei: [
       { nome: "MVP Difensori", numero: 1 }
     ] },
     { nome: "Gallo", squadra: "FCAC", gol: 0, trofei: [
@@ -101,14 +101,14 @@ const DATA = {
     { nome: "Zaza", squadra: "FCAC", premi: 1 },
     { nome: "Gallo", squadra: "FCAC", premi: 1 },
     { nome: "Berardi", squadra: "FCAC", premi: 1 },
-    { nome: "?", squadra: "?", premi: 1 }
+    { nome: "Campanale", squadra: "FCAC", premi: 1 }
     // Aggiungi qui i giocatori che vincono il premio MVP di giornata.
   ],
 
   // ---------- PORTIERI (es. clean sheet / gol subiti) ----------
   portieri: [
-    { nome: "Lastella", squadra: "High Sea", cleanSheet: 0, golSubiti: 42 },
-    { nome: "Gallo", squadra: "FCAC", cleanSheet: 0, golSubiti: 33 }
+    { nome: "Lastella", squadra: "High Sea", cleanSheet: 0, golSubiti: 46 },
+    { nome: "Gallo", squadra: "FCAC", cleanSheet: 0, golSubiti: 38 }
     // Aggiorna dopo ogni partita.
   ],
 
@@ -159,7 +159,10 @@ const DATA = {
        golCasa: 6, golTrasferta: 6, marcatori: "Dell'Accio 4, Capogna, Bacellieri | Berardi 5, Campanale", mvp: "Berardi" },
      { giornata: 7, data: "2026-11-27", ora: "11:00", campo: "T.Stadium",
        casa: "FCAC", trasferta: "High Sea",
-       golCasa: 8, golTrasferta: 7, marcatori: "Campanale 3, Berardi 2, Zaza, Rossano, Autogoal | Bovino 3, Dell'Accio, Capogna, Chiarulli, Bacellieri", mvp: "?" }
+       golCasa: 8, golTrasferta: 7, marcatori: "Campanale 3, Berardi 2, Zaza, Rossano, Autogoal | Bovino 3, Dell'Accio, Capogna, Chiarulli, Bacellieri", mvp: "?" },
+     { giornata: 9, data: "2026-12-01", ora: "10:00", campo: "T.Stadium",
+       casa: "High Sea", trasferta: "FCAC",
+       golCasa: 5, golTrasferta: 4, marcatori: "Chiarulli 3, Bacellieri, Autogoal | Zaza 2, Berardi, Campanale", mvp: "Capogna" }
   ],
    
   // ---------- FORMAZIONI SQUADRE ----------
